@@ -1,9 +1,12 @@
 {
-  "name": "glide-api-mcp-server",
+  "name": "@iflow-mcp/glide-api-mcp-server",
   "version": "0.1.0",
   "description": "MCP server for interacting with Glide API v1 and v2",
   "type": "module",
   "main": "build/index.js",
+  "bin": {
+    "glide-api-mcp-server": "build/index.js"
+  },
   "scripts": {
     "build": "tsc && chmod +x build/index.js",
     "watch": "tsc -w",
